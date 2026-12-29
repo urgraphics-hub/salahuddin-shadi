@@ -79,6 +79,10 @@ img{max-width:100%}
 .fw{position:fixed;width:7px;height:7px;border-radius:50%;pointer-events:none;z-index:4}
 main{position:relative}main>section:first-child{padding-top:66px}
 .after{visibility:hidden}.done .after{visibility:visible}
+html,body{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
+html{overflow-x:clip}body{touch-action:pan-y pinch-zoom;position:relative}
+main{width:100%;overflow:hidden;overflow:clip}
+#cover{overflow-x:hidden}
 </style></head><body>
 <audio id="au" src="naat.mp3" loop preload="auto"></audio>
 <button id="snd" aria-label="آواز بند یا چالو کریں" hidden>🔊</button>
